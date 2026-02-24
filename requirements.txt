@@ -1,0 +1,15 @@
+# 学习 Agent 依赖
+
+# LlamaIndex 核心
+llama-index-core>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+
+# HTTP 客户端
+httpx>=0.24.0
+
+# Chainlit
+chainlit>=1.0.0
+
+# 环境变量（可选）
+python-dotenv>=1.0.0
