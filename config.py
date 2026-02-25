@@ -18,7 +18,7 @@ DATA_DIR = PROJECT_ROOT.parent / "data"
 # ============================================================================
 
 # LLM 和 Embedding
-API_KEY = os.getenv("LLM_API_KEY", "sk-pWFSmz5137OpVu09n8CPq4AWQYZqJEkVZrF6GbzmgKfHlCm4")
+API_KEY = os.getenv("LLM_API_KEY", "Input your API-KEY")
 BASE_URL = os.getenv("LLM_API_BASE", "https://www.yunqiaoai.top/v1")
 LLM_MODEL = "gpt-4o-mini"
 # LLM_MODEL = "gpt-4o"
