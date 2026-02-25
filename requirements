@@ -1,0 +1,11 @@
+pypdf
+requirements-chainlit.txt
+uv
+mineru[all]
+
+# Chainlit + Llama Index PDF 对话界面依赖
+chainlit>=1.0.0
+llama-index>=0.10.0
+llama-index-llms-openai
+llama-index-embeddings-openai
+openai>=1.0.0
